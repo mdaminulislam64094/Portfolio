@@ -1,0 +1,6 @@
+{
+  "name": "Mohammad Aminul Islam — Video Editor & Director",
+  "description": "Personal portfolio of Mohammad Aminul Islam, video editor, video director, and visual content creator based in Cox's Bazar, Bangladesh.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
