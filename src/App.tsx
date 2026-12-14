@@ -218,7 +218,7 @@ export default function App() {
 
           {/* Direction & Post-Production Widescreen Showcase Frame */}
           <figure className="mt-7 overflow-hidden rounded-xl border border-zinc-800 bg-[#111317] sm:mt-8 sm:rounded-2xl">
-            <div className="aspect-[2.38/1] w-full overflow-hidden bg-[#090D12]">
+            <div className="aspect-[1493/640] w-full overflow-hidden bg-[#090D12]">
               <img
                 src={PROFILE.heroImage}
                 alt="Mohammad Aminul Islam — Direction and Post-Production Showcase Banner"

@@ -56,7 +56,7 @@ export const PROFILE = {
   phone: '01786155632',
   email: 'mdaminulislam64094@gmail.com',
   portraitImage: '/assets/aistudio/My_picture_fdd045ef.jpg',
-  heroImage: '/assets/aistudio/2fedf620-d91d-4092-9543-af545e8c176e_62c7a6b1.webp',
+  heroImage: '/assets/aistudio/2fedf620-d91d-4092-9543-af545e8c176e_62c7a6b1.webp_a395c4a2.jpeg',
   studioSampleImage: '/src/assets/images/studio_edit_suite_sample_1797148989121.jpg',
   valueProposition:
     'Shaping music videos, institutional documentaries, and social-first brand campaigns from concept and camera direction through rhythmic editing, motion titles, and cohesive visual design.',
